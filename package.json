@@ -34,7 +34,7 @@
     "karma-phantomjs-launcher": "~0.1.4",
     "require-dir": "~0.1.0",
     "browser-sync": "~2.2.2",
-    "http-proxy": "~1.8.1",
+    "http-proxy": "~1.18.1",
     "chalk": "~1.0.0",
     "protractor": "~1.8.0",
     "uglify-save-license": "~0.4.1"
